@@ -19,4 +19,4 @@ Several human players (at least two) can manage their soccer teams out of a list
 
 
 **_Class Diagram_**
-![](https://i.imgur.com/moEmXYf.jpg)
+![](https://i.imgur.com/VvFyAnk.jpg)
